@@ -16,19 +16,6 @@ I started with native Android and iOS development and have worked with Flutter i
 - [Threadstone](https://github.com/gabrimatic/threadstone): offline terminal chat with MLX models on Apple Silicon, with streaming replies and session recovery.
 - [personal_ollama_cli](https://github.com/gabrimatic/personal_ollama_cli): a terminal client for local Ollama models.
 
-## 🖥️ Mac apps
-
-Free, open-source menu bar apps for macOS.
-
-- [Notchline](https://github.com/gabrimatic/notchline): turns the MacBook notch into an island for music, volume, battery, calendar, and a shelf for files.
-- [Shotcard](https://github.com/gabrimatic/shotcard): copies every screenshot and screen recording to the clipboard and shows a card of quick actions.
-- [Inkbar](https://github.com/gabrimatic/inkbar): select text in any app and get a bar of actions, with on-device translation and Apple Intelligence.
-- [Dockline](https://github.com/gabrimatic/dockline): window previews on the Dock and an Option-Tab window switcher, sharp even with Stage Manager.
-- [Toolchest](https://github.com/gabrimatic/toolchest): Finder cut and paste, a quit guard, a Hyper key, text capture, mic mute, Keep Awake, and more.
-- [Switchtone](https://github.com/gabrimatic/switchtone): real mechanical keyboard sounds for every key you press, placed in 3D.
-
-And one game: [Glowshift](https://github.com/gabrimatic/glowshift), a neon arena game made in Godot. You can [play it in your browser](https://gabrimatic.github.io/glowshift/).
-
 ## 🧩 Flutter and Dart
 
 ### [Contributions to Flutter](https://www.gabrimatic.info/flutter-sdk)
@@ -48,6 +35,19 @@ Everything that landed is here, newest first: [gabrimatic.info/flutter-sdk](http
 - [flutter_chrome_extension](https://github.com/gabrimatic/flutter_chrome_extension): a Manifest V3 Chrome extension starter built with Flutter Web.
 
 [Packages on pub.dev](https://pub.dev/publishers/gabrimatic.info/packages)
+
+## 🖥️ Mac apps
+
+Free, open-source menu bar apps for macOS.
+
+- [Notchline](https://github.com/gabrimatic/notchline): turns the MacBook notch into an island for music, volume, battery, calendar, and a shelf for files.
+- [Shotcard](https://github.com/gabrimatic/shotcard): copies every screenshot and screen recording to the clipboard and shows a card of quick actions.
+- [Inkbar](https://github.com/gabrimatic/inkbar): select text in any app and get a bar of actions, with on-device translation and Apple Intelligence.
+- [Dockline](https://github.com/gabrimatic/dockline): window previews on the Dock and an Option-Tab window switcher, sharp even with Stage Manager.
+- [Toolchest](https://github.com/gabrimatic/toolchest): Finder cut and paste, a quit guard, a Hyper key, text capture, mic mute, Keep Awake, and more.
+- [Switchtone](https://github.com/gabrimatic/switchtone): real mechanical keyboard sounds for every key you press, placed in 3D.
+
+And one game: [Glowshift](https://github.com/gabrimatic/glowshift), a neon arena game made in Godot. You can [play it in your browser](https://gabrimatic.github.io/glowshift/).
 
 ## 🛠️ Tools for agents
 
