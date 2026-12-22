@@ -1,5 +1,3 @@
-<h3><rp>Hi</rp><picture><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/title-hi-phone-dark.svg"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 944px)" srcset="assets/title-hi-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/title-hi-phone-light.svg"><source media="(min-width: 768px) and (max-width: 944px)" srcset="assets/title-hi-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/title-hi-dark.svg"><img src="assets/title-hi-light.svg" width="100%" align="top" alt="Hi"></picture></h3>
-
 I'm Soroush Yousefpour (gabrimatic), a senior software engineer in Berlin. I build mobile apps, Mac apps, and AI tools, with a focus on local inference, voice, and coding agents.
 
 I started with native Android and iOS development and have worked with Flutter in production since 2019.
