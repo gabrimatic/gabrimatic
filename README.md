@@ -24,7 +24,7 @@ On-device dictation and transcription for macOS, iOS, and Android, with desktop 
 
 <a href="https://github.com/gabrimatic/kokoro-mlx"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/kokoro-mlx-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/kokoro-mlx-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/kokoro-mlx-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/kokoro-mlx-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/kokoro-mlx-dark.svg"><img src="assets/kokoro-mlx-light.svg" width="42%" align="left" alt="The word Hello, spoken as a sound wave"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/kokoro-mlx">kokoro-mlx</a></h3>
+<p><b><a href="https://github.com/gabrimatic/kokoro-mlx">kokoro-mlx</a></b></p>
 
 MLX inference library for Kokoro text-to-speech on Apple Silicon.
 
@@ -32,7 +32,7 @@ MLX inference library for Kokoro text-to-speech on Apple Silicon.
 
 <a href="https://github.com/gabrimatic/qwen3-asr-mlx"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/qwen3-asr-mlx-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/qwen3-asr-mlx-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/qwen3-asr-mlx-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/qwen3-asr-mlx-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/qwen3-asr-mlx-dark.svg"><img src="assets/qwen3-asr-mlx-light.svg" width="42%" align="left" alt="A microphone and the words it heard: Hello, world. English."></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/qwen3-asr-mlx">qwen3-asr-mlx</a></h3>
+<p><b><a href="https://github.com/gabrimatic/qwen3-asr-mlx">qwen3-asr-mlx</a></b></p>
 
 MLX inference library for Qwen3-ASR speech recognition on Apple Silicon.
 
@@ -40,7 +40,7 @@ MLX inference library for Qwen3-ASR speech recognition on Apple Silicon.
 
 <a href="https://github.com/gabrimatic/ocr-capture"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/ocr-capture-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/ocr-capture-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/ocr-capture-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/ocr-capture-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/ocr-capture-dark.svg"><img src="assets/ocr-capture-light.svg" width="42%" align="left" alt="A selection drawn around words on a screen"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/ocr-capture">OCR Capture</a></h3>
+<p><b><a href="https://github.com/gabrimatic/ocr-capture">OCR Capture</a></b></p>
 
 Copy text from a screen region or image using Apple's on-device Vision framework.
 
@@ -48,7 +48,7 @@ Copy text from a screen region or image using Apple's on-device Vision framework
 
 <a href="https://github.com/gabrimatic/threadstone"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/threadstone-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/threadstone-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/threadstone-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/threadstone-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/threadstone-dark.svg"><img src="assets/threadstone-light.svg" width="42%" align="left" alt="A chat that runs on the Mac, with no internet"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/threadstone">Threadstone</a></h3>
+<p><b><a href="https://github.com/gabrimatic/threadstone">Threadstone</a></b></p>
 
 Offline terminal chat with MLX models on Apple Silicon, with streaming replies and session recovery.
 
@@ -56,7 +56,7 @@ Offline terminal chat with MLX models on Apple Silicon, with streaming replies a
 
 <a href="https://github.com/gabrimatic/personal_ollama_cli"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/ollama-cli-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/ollama-cli-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/ollama-cli-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/ollama-cli-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/ollama-cli-dark.svg"><img src="assets/ollama-cli-light.svg" width="42%" align="left" alt="A question typed into a terminal, and its answer"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/personal_ollama_cli">personal_ollama_cli</a></h3>
+<p><b><a href="https://github.com/gabrimatic/personal_ollama_cli">personal_ollama_cli</a></b></p>
 
 A terminal client for local Ollama models.
 
@@ -80,7 +80,7 @@ The packages are also on [pub.dev](https://pub.dev/publishers/gabrimatic.info/pa
 
 <a href="https://github.com/gabrimatic/restart_app"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/restart-app-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/restart-app-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/restart-app-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/restart-app-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/restart-app-dark.svg"><img src="assets/restart-app-light.svg" width="42%" align="left" alt="A browser, a phone and a desktop window starting again"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/restart_app">restart_app</a></h3>
+<p><b><a href="https://github.com/gabrimatic/restart_app">restart_app</a></b></p>
 
 Restart or relaunch Flutter apps across mobile, desktop, and web, with platform-specific behavior.
 
@@ -88,7 +88,7 @@ Restart or relaunch Flutter apps across mobile, desktop, and web, with platform-
 
 <a href="https://github.com/gabrimatic/passes_box"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/passes-box-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/passes-box-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/passes-box-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/passes-box-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/passes-box-dark.svg"><img src="assets/passes-box-light.svg" width="42%" align="left" alt="A list of hidden passwords, one of them locked"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/passes_box">PassesBox</a></h3>
+<p><b><a href="https://github.com/gabrimatic/passes_box">PassesBox</a></b></p>
 
 An offline password manager.
 
@@ -96,7 +96,7 @@ An offline password manager.
 
 <a href="https://github.com/gabrimatic/otp_auth"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/otp-auth-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/otp-auth-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/otp-auth-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/otp-auth-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/otp-auth-dark.svg"><img src="assets/otp-auth-light.svg" width="42%" align="left" alt="A six-digit code and the time it has left"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/otp_auth">otp_auth</a></h3>
+<p><b><a href="https://github.com/gabrimatic/otp_auth">otp_auth</a></b></p>
 
 Generate and verify HOTP and TOTP one-time passwords in Dart.
 
@@ -104,7 +104,7 @@ Generate and verify HOTP and TOTP one-time passwords in Dart.
 
 <a href="https://github.com/gabrimatic/graphql_fragment_builder"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/graphql-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/graphql-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/graphql-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/graphql-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/graphql-dark.svg"><img src="assets/graphql-light.svg" width="42%" align="left" alt="A GraphQL query using a fragment called Profile"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/graphql_fragment_builder">graphql_fragment_builder</a></h3>
+<p><b><a href="https://github.com/gabrimatic/graphql_fragment_builder">graphql_fragment_builder</a></b></p>
 
 Build GraphQL queries, variables, and reusable fragments in Dart.
 
@@ -112,7 +112,7 @@ Build GraphQL queries, variables, and reusable fragments in Dart.
 
 <a href="https://github.com/gabrimatic/persian_datetimepickers"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/persian-pickers-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/persian-pickers-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/persian-pickers-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/persian-pickers-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/persian-pickers-dark.svg"><img src="assets/persian-pickers-light.svg" width="42%" align="left" alt="A date wheel showing the Jalali date 1405/10/1"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/persian_datetimepickers">persian_datetimepickers</a></h3>
+<p><b><a href="https://github.com/gabrimatic/persian_datetimepickers">persian_datetimepickers</a></b></p>
 
 Jalali (Persian) and Gregorian date and time pickers for Flutter.
 
@@ -120,7 +120,7 @@ Jalali (Persian) and Gregorian date and time pickers for Flutter.
 
 <a href="https://github.com/gabrimatic/center_the_widgets"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/center-widgets-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/center-widgets-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/center-widgets-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/center-widgets-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/center-widgets-dark.svg"><img src="assets/center-widgets-light.svg" width="42%" align="left" alt="A phone layout centered in a wide window"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/center_the_widgets">center_the_widgets</a></h3>
+<p><b><a href="https://github.com/gabrimatic/center_the_widgets">center_the_widgets</a></b></p>
 
 Keep mobile layouts centered and readable on larger screens.
 
@@ -128,7 +128,7 @@ Keep mobile layouts centered and readable on larger screens.
 
 <a href="https://github.com/gabrimatic/flutter_chrome_extension"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/chrome-extension-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/chrome-extension-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/chrome-extension-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/chrome-extension-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/chrome-extension-dark.svg"><img src="assets/chrome-extension-light.svg" width="42%" align="left" alt="An extension opening from the browser toolbar"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/flutter_chrome_extension">flutter_chrome_extension</a></h3>
+<p><b><a href="https://github.com/gabrimatic/flutter_chrome_extension">flutter_chrome_extension</a></b></p>
 
 A Manifest V3 Chrome extension starter built with Flutter Web.
 
@@ -142,7 +142,7 @@ Free, open-source menu bar apps for macOS.
 
 <a href="https://github.com/gabrimatic/notchline"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/notchline-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/notchline-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/notchline-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/notchline-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/notchline-dark.svg"><img src="assets/notchline-light.svg" width="42%" align="left" alt="The MacBook notch, open as a music player"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/notchline"><img src="assets/icon-notchline.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/notchline">Notchline</a></h3>
+<p><b><a href="https://github.com/gabrimatic/notchline"><img src="assets/icon-notchline.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/notchline">Notchline</a></b></p>
 
 Turns the MacBook notch into an island for music, volume, battery, calendar, and a shelf for files.
 
@@ -150,7 +150,7 @@ Turns the MacBook notch into an island for music, volume, battery, calendar, and
 
 <a href="https://github.com/gabrimatic/shotcard"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/shotcard-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/shotcard-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/shotcard-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/shotcard-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/shotcard-dark.svg"><img src="assets/shotcard-light.svg" width="42%" align="left" alt="A fresh screenshot in the corner, with Copy and Save As buttons"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/shotcard"><img src="assets/icon-shotcard.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/shotcard">Shotcard</a></h3>
+<p><b><a href="https://github.com/gabrimatic/shotcard"><img src="assets/icon-shotcard.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/shotcard">Shotcard</a></b></p>
 
 Copies every screenshot and screen recording to the clipboard and shows a card of quick actions.
 
@@ -158,7 +158,7 @@ Copies every screenshot and screen recording to the clipboard and shows a card o
 
 <a href="https://github.com/gabrimatic/inkbar"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/inkbar-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/inkbar-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/inkbar-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/inkbar-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/inkbar-dark.svg"><img src="assets/inkbar-light.svg" width="42%" align="left" alt="A bar of actions above selected text"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/inkbar"><img src="assets/icon-inkbar.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/inkbar">Inkbar</a></h3>
+<p><b><a href="https://github.com/gabrimatic/inkbar"><img src="assets/icon-inkbar.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/inkbar">Inkbar</a></b></p>
 
 Select text in any app and get a bar of actions, with on-device translation and Apple Intelligence.
 
@@ -166,7 +166,7 @@ Select text in any app and get a bar of actions, with on-device translation and 
 
 <a href="https://github.com/gabrimatic/dockline"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/dockline-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/dockline-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/dockline-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/dockline-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/dockline-dark.svg"><img src="assets/dockline-light.svg" width="42%" align="left" alt="Three window previews above an icon in the Dock"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/dockline"><img src="assets/icon-dockline.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/dockline">Dockline</a></h3>
+<p><b><a href="https://github.com/gabrimatic/dockline"><img src="assets/icon-dockline.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/dockline">Dockline</a></b></p>
 
 Window previews on the Dock and an Option-Tab window switcher, sharp even with Stage Manager.
 
@@ -174,7 +174,7 @@ Window previews on the Dock and an Option-Tab window switcher, sharp even with S
 
 <a href="https://github.com/gabrimatic/toolchest"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/toolchest-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/toolchest-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/toolchest-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/toolchest-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/toolchest-dark.svg"><img src="assets/toolchest-light.svg" width="42%" align="left" alt="Six tools: cut, quit guard, Hyper key, text capture, mic mute, Keep Awake"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/toolchest"><img src="assets/icon-toolchest.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/toolchest">Toolchest</a></h3>
+<p><b><a href="https://github.com/gabrimatic/toolchest"><img src="assets/icon-toolchest.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/toolchest">Toolchest</a></b></p>
 
 Finder cut and paste, a quit guard, a Hyper key, text capture, mic mute, Keep Awake, and more.
 
@@ -182,7 +182,7 @@ Finder cut and paste, a quit guard, a Hyper key, text capture, mic mute, Keep Aw
 
 <a href="https://github.com/gabrimatic/switchtone"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/switchtone-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/switchtone-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/switchtone-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/switchtone-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/switchtone-dark.svg"><img src="assets/switchtone-light.svg" width="42%" align="left" alt="A keyboard with sound rising from the key being pressed"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/switchtone"><img src="assets/icon-switchtone.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/switchtone">Switchtone</a></h3>
+<p><b><a href="https://github.com/gabrimatic/switchtone"><img src="assets/icon-switchtone.png" width="28" align="absmiddle" alt=""></a> <a href="https://github.com/gabrimatic/switchtone">Switchtone</a></b></p>
 
 Real mechanical keyboard sounds for every key you press, placed in 3D.
 
@@ -204,7 +204,7 @@ Three MCP servers and a voice agent.
 
 <a href="https://github.com/gabrimatic/tmux-mcp"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/tmux-mcp-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/tmux-mcp-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/tmux-mcp-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/tmux-mcp-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/tmux-mcp-dark.svg"><img src="assets/tmux-mcp-light.svg" width="42%" align="left" alt="An agent and a person typing in the same terminal"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/tmux-mcp">tmux-mcp</a></h3>
+<p><b><a href="https://github.com/gabrimatic/tmux-mcp">tmux-mcp</a></b></p>
 
 Persistent terminals for AI agents. You can attach to the same session, see what's happening, and take over.
 
@@ -212,7 +212,7 @@ Persistent terminals for AI agents. You can attach to the same session, see what
 
 <a href="https://github.com/gabrimatic/mcp-web-search-tool"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/web-search-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/web-search-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/web-search-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/web-search-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/web-search-dark.svg"><img src="assets/web-search-light.svg" width="42%" align="left" alt="A search and its three numbered sources"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/mcp-web-search-tool">MCP Web Search Tool</a></h3>
+<p><b><a href="https://github.com/gabrimatic/mcp-web-search-tool">MCP Web Search Tool</a></b></p>
 
 Web search, page reading, and source citations for assistants.
 
@@ -220,7 +220,7 @@ Web search, page reading, and source citations for assistants.
 
 <a href="https://github.com/gabrimatic/mcp-prose-memory"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/prose-memory-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/prose-memory-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/prose-memory-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/prose-memory-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/prose-memory-dark.svg"><img src="assets/prose-memory-light.svg" width="42%" align="left" alt="A fact saved in one session and recalled in the next"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/mcp-prose-memory">mcp-prose-memory</a></h3>
+<p><b><a href="https://github.com/gabrimatic/mcp-prose-memory">mcp-prose-memory</a></b></p>
 
 Structured memory that agents can keep across sessions.
 
@@ -228,7 +228,7 @@ Structured memory that agents can keep across sessions.
 
 <a href="https://github.com/gabrimatic/realtime-operator"><picture><source media="(prefers-color-scheme: dark) and (max-width: 560px)" srcset="assets/realtime-operator-dark.svg" width="640"><source media="(max-width: 560px)" srcset="assets/realtime-operator-light.svg" width="640"><source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 860px)" srcset="assets/realtime-operator-dark.svg" width="640"><source media="(min-width: 768px) and (max-width: 860px)" srcset="assets/realtime-operator-light.svg" width="640"><source media="(prefers-color-scheme: dark)" srcset="assets/realtime-operator-dark.svg"><img src="assets/realtime-operator-light.svg" width="42%" align="left" alt="A spoken request opening the Notes app"></picture></a>
 
-<h3><a href="https://github.com/gabrimatic/realtime-operator">Realtime Operator</a></h3>
+<p><b><a href="https://github.com/gabrimatic/realtime-operator">Realtime Operator</a></b></p>
 
 Voice control for local tools on your computer, using the OpenAI Realtime API.
 
